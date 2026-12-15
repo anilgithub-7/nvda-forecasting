@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Data: re-fetched by `python -m nvda_forecasting.data`, never committed.
+# A CSV in git goes stale silently and nobody notices the numbers moved.
+data/
+*.csv
+!results/*.csv
+
+# Model artefacts: reproduced by the benchmark, too large and too opaque to
+# track usefully.
+*.pt
+*.pth
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.onnx
+
+# Prophet / cmdstan build output
+*.stan
+*.hpp
+/tmp/
+
+# Notebooks are for exploring; the committed pipeline is the record.
+# Delete this line if you commit a notebook on purpose.
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# --- Secrets: never commit. A key in git history is public once the repo is,
+# --- and deleting it later does not un-publish it. It has to be rotated.
+.env
+.env.*
+!.env.example
+.secret_key
+*.secret_key
+secrets.json
+secrets.yaml
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+.netrc
+.pgpass
+.npmrc
+.pypirc
